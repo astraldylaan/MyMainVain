@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Página Oficial Dylan</title>
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #000;
+        font-family: Arial, sans-serif;
+        color: #fff;
+    }
+
+    .container {
+        position: relative;
+        display: inline-block;
+    }
+
+    .container img {
+        max-width: 90%;
+        max-height: 90%;
+        border-radius: 10px;
+        box-shadow: 0 0 30px rgba(255, 255, 255, 0.7);
+        display: block;
+    }
+
+    .socials {
+        position: absolute;
+        top: 20px;
+        left: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .social-link, .discord-copy {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        background-color: rgba(0,0,0,0.6);
+        padding: 5px 10px;
+        border-radius: 5px;
+        text-decoration: none;
+        color: #fff;
+        font-weight: bold;
+        transition: background 0.2s;
+        font-size: 14px;
+    }
+
+    .social-link:hover, .discord-copy:hover {
+        background-color: rgba(0,0,0,0.8);
+    }
+
+    .social-link img, .discord-copy img {
+        width: 20px;
+        height: 20px;
+    }
+
+    .copy-btn {
+        background-color: #fff;
+        color: #000;
+        border: none;
+        border-radius: 3px;
+        padding: 2px 6px;
+        cursor: pointer;
+        font-size: 12px;
+    }
+</style>
+</head>
+<body>
+<div class="container">
+    <!-- Imagen principal -->
+    <img src="clown.jpeg" alt="Imagen Clown">
+
+    <!-- Redes sociales dentro de la imagen -->
+    <div class="socials">
+        <a class="social-link" href="https://www.instagram.com/dylan._deleonn/" target="_blank">
+            <img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="Instagram">
+            dylan._deleonn
+        </a>
+        <a class="social-link" href="https://www.tiktok.com/@dylan_.deleon" target="_blank">
+            <img src="https://cdn-icons-png.flaticon.com/512/3046/3046123.png" alt="TikTok">
+            dylan_.deleon
+        </a>
+        <div class="discord-copy" onclick="copyDiscord()">
+            <img src="https://cdn-icons-png.flaticon.com/512/2111/2111370.png" alt="Discord">
+            dylan._Deleon
+            <button class="copy-btn">Copiar</button>
+        </div>
+    </div>
+</div>
+
+<script>
+function copyDiscord() {
+    const discordUser = 'dylan._Deleon';
+    navigator.clipboard.writeText(discordUser).then(() => {
+        alert('Usuario de Discord copiado: ' + discordUser);
+    });
+}
+</script>
+</body>
+</html>
